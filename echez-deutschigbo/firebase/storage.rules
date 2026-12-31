@@ -1,0 +1,47 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isPremiumUser() {
+      return isAuthenticated() && 
+             firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.isPremium == true;
+    }
+    
+    // Public audio files (accessible to all authenticated users)
+    match /audio/free/{allPaths=**} {
+      allow read: if isAuthenticated();
+      allow write: if false; // Only admins via console
+    }
+    
+    // Premium audio files (only for premium users)
+    match /audio/premium/{allPaths=**} {
+      allow read: if isPremiumUser();
+      allow write: if false;
+    }
+    
+    // Public images (accessible to everyone)
+    match /images/public/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+    
+    // User profile pictures
+    match /users/{userId}/profile/{fileName} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && request.auth.uid == userId
+                   && request.resource.size < 5 * 1024 * 1024 // Max 5MB
+                   && request.resource.contentType.matches('image/.*');
+    }
+    
+    // Lesson content (read-only for authenticated users)
+    match /lessons/{allPaths=**} {
+      allow read: if isAuthenticated();
+      allow write: if false;
+    }
+  }
+}

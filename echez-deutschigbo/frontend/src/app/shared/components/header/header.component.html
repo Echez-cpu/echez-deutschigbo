@@ -1,0 +1,71 @@
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+      <!-- Logo -->
+      <a routerLink="/" class="logo">
+        <span class="logo-de">Deutsch</span>
+        <span class="logo-connector">↔</span>
+        <span class="logo-ig">Igbo</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-desktop">
+        <a [routerLink]="authService.isAuthenticated() ? '/lessons' : '/'" 
+           routerLinkActive="active" 
+           [routerLinkActiveOptions]="{exact: true}">
+          {{ authService.isAuthenticated() ? '🏠 Lernpfad' : 'Home' }}
+        </a>
+        <a routerLink="/vocabulary" routerLinkActive="active" *ngIf="authService.isAuthenticated()">📚 Vokabeln</a>
+        <a routerLink="/lessons" routerLinkActive="active" *ngIf="authService.isAuthenticated()">Lektionen</a>
+        <a routerLink="/dashboard" routerLinkActive="active" *ngIf="authService.isAuthenticated()">Dashboard</a>
+        <a routerLink="/test" routerLinkActive="active">🔥 Test</a>
+      </nav>
+
+      <!-- Auth Buttons (Desktop) -->
+      <div class="auth-buttons-desktop">
+        <ng-container *ngIf="!authService.isAuthenticated()">
+          <a routerLink="/auth/login" class="btn btn-outline">Anmelden</a>
+          <a routerLink="/auth/register" class="btn btn-primary">Kostenlos starten</a>
+        </ng-container>
+        
+        <ng-container *ngIf="authService.isAuthenticated()">
+          <div class="user-menu">
+            <span class="user-name">{{ authService.userProfile()?.displayName }}</span>
+            <button class="btn btn-outline" (click)="logout()">Abmelden</button>
+          </div>
+        </ng-container>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button class="mobile-menu-btn" (click)="toggleMobileMenu()" aria-label="Menu">
+        <span [class.open]="mobileMenuOpen"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav class="nav-mobile" [class.open]="mobileMenuOpen">
+      <a [routerLink]="authService.isAuthenticated() ? '/lessons' : '/'" 
+         routerLinkActive="active" 
+         [routerLinkActiveOptions]="{exact: true}" 
+         (click)="toggleMobileMenu()">
+        {{ authService.isAuthenticated() ? '🏠 Lernpfad' : 'Home' }}
+      </a>
+      <a routerLink="/vocabulary" routerLinkActive="active" *ngIf="authService.isAuthenticated()" (click)="toggleMobileMenu()">📚 Vokabeln</a>
+      <a routerLink="/lessons" routerLinkActive="active" *ngIf="authService.isAuthenticated()" (click)="toggleMobileMenu()">Lektionen</a>
+      <a routerLink="/dashboard" routerLinkActive="active" *ngIf="authService.isAuthenticated()" (click)="toggleMobileMenu()">Dashboard</a>
+      <a routerLink="/test" routerLinkActive="active" (click)="toggleMobileMenu()">🔥 Firebase Test</a>
+      
+      <div class="mobile-auth">
+        <ng-container *ngIf="!authService.isAuthenticated()">
+          <a routerLink="/auth/login" class="btn btn-outline btn-full" (click)="toggleMobileMenu()">Anmelden</a>
+          <a routerLink="/auth/register" class="btn btn-primary btn-full" (click)="toggleMobileMenu()">Kostenlos starten</a>
+        </ng-container>
+        
+        <ng-container *ngIf="authService.isAuthenticated()">
+          <p class="mobile-user-name">{{ authService.userProfile()?.displayName }}</p>
+          <button class="btn btn-secondary btn-full" (click)="logout()">Abmelden</button>
+        </ng-container>
+      </div>
+    </nav>
+  </div>
+</header>

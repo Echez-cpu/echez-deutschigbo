@@ -1,0 +1,167 @@
+<div class="audio-recorder-container">
+  <header class="header">
+    <h1>🎤 Audio Recorder</h1>
+    <p>Record native Igbo pronunciations for vocabulary words</p>
+  </header>
+
+  <div class="stats-bar">
+    <div class="stat">
+      <span class="stat-label">Total Words</span>
+      <span class="stat-value">{{ vocabularyWords.length }}</span>
+    </div>
+    <div class="stat">
+      <span class="stat-label">German Recorded</span>
+      <span class="stat-value">{{ germanRecorded }}</span>
+    </div>
+    <div class="stat">
+      <span class="stat-label">Igbo Recorded</span>
+      <span class="stat-value">{{ igboRecorded }}</span>
+    </div>
+    <div class="stat">
+      <span class="stat-label">Progress</span>
+      <span class="stat-value">
+        {{ totalRecorded }} / {{ vocabularyWords.length }}
+        ({{ (totalRecorded / vocabularyWords.length * 100) | number:'1.0-0' }}%)
+      </span>
+    </div>
+  </div>
+
+  <div class="main-content" *ngIf="currentWord">
+    
+    <!-- Current Word Display -->
+    <div class="word-card">
+      <div class="word-header">
+        <span class="word-number">Word {{ currentIndex + 1 }} of {{ vocabularyWords.length }}</span>
+        <span class="word-id">{{ currentWord.id }}</span>
+      </div>
+      
+      <div class="word-content">
+        <div class="word-row">
+          <span class="language-label">🇩🇪 German:</span>
+          <span class="word-text">{{ currentWord.german }}</span>
+          <button 
+            class="btn-play-existing" 
+            *ngIf="currentWord.audioUrlGerman"
+            (click)="playExistingAudio('de')"
+            title="Play existing German audio">
+            ▶️
+          </button>
+          <span class="recorded-badge" *ngIf="currentWord.audioUrlGerman">✅</span>
+        </div>
+        
+        <div class="word-row">
+          <span class="language-label">🇳🇬 Igbo:</span>
+          <span class="word-text">{{ currentWord.igbo }}</span>
+          <button 
+            class="btn-play-existing" 
+            *ngIf="currentWord.audioUrlIgbo"
+            (click)="playExistingAudio('ig')"
+            title="Play existing Igbo audio">
+            ▶️
+          </button>
+          <span class="recorded-badge" *ngIf="currentWord.audioUrlIgbo">✅</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recording Controls -->
+    <div class="recording-controls">
+      <div class="record-buttons">
+        <button 
+          class="btn-record btn-record-german"
+          [disabled]="recording || uploading"
+          (click)="startRecording('de')">
+          🎤 Record German
+        </button>
+        
+        <button 
+          class="btn-record btn-record-igbo"
+          [disabled]="recording || uploading"
+          (click)="startRecording('ig')">
+          🎤 Record Igbo
+        </button>
+      </div>
+
+      <div class="recording-status" *ngIf="recording">
+        <div class="recording-indicator">
+          <span class="red-dot"></span>
+          Recording {{ currentLanguage === 'de' ? 'German' : 'Igbo' }}...
+          <span class="recording-time">{{ formatTime(recordingTime) }}</span>
+        </div>
+        <button class="btn-stop" (click)="stopRecording()">
+          ⏹️ Stop Recording
+        </button>
+      </div>
+
+      <div class="playback-controls" *ngIf="audioBlob && !recording">
+        <p class="recorded-info">
+          ✅ Recorded {{ currentLanguage === 'de' ? 'German' : 'Igbo' }} 
+          ({{ formatTime(recordingTime) }})
+        </p>
+        <div class="playback-buttons">
+          <button class="btn-play" (click)="playRecording()">
+            ▶️ Play
+          </button>
+          <button class="btn-save" (click)="saveRecording()" [disabled]="uploading">
+            💾 {{ uploading ? 'Uploading...' : 'Save & Upload' }}
+          </button>
+          <button class="btn-clear" (click)="clearRecording()">
+            🗑️ Discard
+          </button>
+        </div>
+        
+        <div class="upload-progress" *ngIf="uploading">
+          <div class="progress-bar">
+            <div class="progress-fill" [style.width.%]="uploadProgress"></div>
+          </div>
+          <span class="progress-text">{{ uploadProgress }}%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="navigation">
+      <button 
+        class="btn-nav btn-prev"
+        [disabled]="currentIndex === 0 || recording"
+        (click)="previousWord()">
+        ← Previous
+      </button>
+      
+      <span class="nav-info">
+        {{ currentIndex + 1 }} / {{ vocabularyWords.length }}
+      </span>
+      
+      <button 
+        class="btn-nav btn-next"
+        [disabled]="currentIndex === vocabularyWords.length - 1 || recording"
+        (click)="nextWord()">
+        Next →
+      </button>
+    </div>
+  </div>
+
+  <!-- Instructions -->
+  <div class="instructions">
+    <h3>📝 Instructions:</h3>
+    <ol>
+      <li>Click "Record German" or "Record Igbo" button</li>
+      <li>Speak clearly into your microphone</li>
+      <li>Click "Stop Recording" when done</li>
+      <li>Click "Play" to review your recording</li>
+      <li>Click "Save & Upload" if satisfied, or "Discard" to re-record</li>
+      <li>App will auto-advance to next word after saving</li>
+    </ol>
+    
+    <div class="tips">
+      <h4>💡 Recording Tips:</h4>
+      <ul>
+        <li>Use a quiet environment</li>
+        <li>Speak at normal pace (not too fast or slow)</li>
+        <li>Emphasize tone markers in Igbo words</li>
+        <li>Keep recordings short (2-5 seconds per word)</li>
+        <li>Listen to playback before saving</li>
+      </ul>
+    </div>
+  </div>
+</div>

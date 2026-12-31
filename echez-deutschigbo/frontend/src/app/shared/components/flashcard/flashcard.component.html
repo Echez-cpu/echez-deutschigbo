@@ -1,0 +1,89 @@
+<div class="flashcard" [class.flipped]="isFlipped() || _showAnswer()">
+  <div class="card-inner">
+    <!-- Front Side (German) -->
+    <div class="card-face card-front">
+      <div class="card-header">
+        <span class="difficulty-badge" [style.background-color]="getDifficultyColor()">
+          {{ getDifficultyLabel() }}
+        </span>
+        <span class="category-badge" *ngIf="vocabulary.category">
+          {{ vocabulary.category }}
+        </span>
+      </div>
+
+      <div class="card-content">
+        <div class="language-label">🇩🇪 Deutsch</div>
+        <h2 class="word">{{ vocabulary.german }}</h2>
+        
+        <button 
+          *ngIf="mode !== 'preview'" 
+          class="btn btn-primary flip-btn"
+          (click)="onFlip()">
+          Antwort zeigen
+        </button>
+      </div>
+
+      <div class="card-footer">
+        <button 
+          class="audio-btn"
+          (click)="onPlayAudio('german')"
+          [disabled]="isPlayingAudio()"
+          title="Play German pronunciation">
+          🔊 DE
+        </button>
+      </div>
+    </div>
+
+    <!-- Back Side (Igbo) -->
+    <div class="card-face card-back">
+      <div class="card-header">
+        <span class="difficulty-badge" [style.background-color]="getDifficultyColor()">
+          {{ getDifficultyLabel() }}
+        </span>
+        <span class="category-badge" *ngIf="vocabulary.category">
+          {{ vocabulary.category }}
+        </span>
+      </div>
+
+      <div class="card-content">
+        <div class="language-label">🇳🇬 Igbo</div>
+        <h2 class="word">{{ vocabulary.igbo }}</h2>
+        <p class="pronunciation">{{ vocabulary.pronunciation }}</p>
+
+        <div class="examples" *ngIf="vocabulary.exampleGerman && vocabulary.exampleIgbo">
+          <button class="btn btn-sm btn-outline" (click)="toggleExample()">
+            {{ showExample() ? 'Beispiele ausblenden' : 'Beispiele anzeigen' }}
+          </button>
+
+          <div class="example-content" *ngIf="showExample()">
+            <div class="example-item">
+              <strong>🇩🇪</strong>
+              <p>{{ vocabulary.exampleGerman }}</p>
+            </div>
+            <div class="example-item">
+              <strong>🇳🇬</strong>
+              <p>{{ vocabulary.exampleIgbo }}</p>
+            </div>
+          </div>
+        </div>
+
+        <button 
+          *ngIf="mode !== 'preview'" 
+          class="btn btn-secondary flip-btn"
+          (click)="onFlip()">
+          Zurück
+        </button>
+      </div>
+
+      <div class="card-footer">
+        <button 
+          class="audio-btn"
+          (click)="onPlayAudio('igbo')"
+          [disabled]="isPlayingAudio()"
+          title="Play Igbo pronunciation">
+          🔊 IG
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

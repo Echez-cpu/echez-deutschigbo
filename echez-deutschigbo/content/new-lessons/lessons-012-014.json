@@ -1,0 +1,88 @@
+{
+  "lessons": {
+    "lesson-012": {
+      "id": "lesson-012",
+      "title": "Hobbys & Interessen",
+      "titleIgbo": "Ihe Na-amasị Anyị",
+      "description": "Talk about hobbies and what you love to do",
+      "order": 12,
+      "unitId": "unit-005",
+      "unitTitle": "Soziales Leben",
+      "icon": "⚽",
+      "estimatedTime": 20,
+      "xpReward": 30,
+      "vocabularyIds": ["vocab-140", "vocab-141", "vocab-142", "vocab-143", "vocab-144", "vocab-145", "vocab-146", "vocab-147", "vocab-148", "vocab-149", "vocab-150", "vocab-151", "vocab-152", "vocab-153", "vocab-154", "vocab-155", "vocab-156", "vocab-157", "vocab-158", "vocab-159"],
+      "prerequisites": ["lesson-011"],
+      
+      "culturalNotes": "Football (bọọlụ) is national obsession! Traditional wrestling (mgba) was historic sport. Music/dance (egwu) same word - always together at celebrations. Nollywood films huge. Social life = community, not just friends.",
+      
+      "usageTips": "'Na-amasị m' = I like/love it. 'Ihe na-amasị m' = what I like. Express preferences loudly - Igbo culture is expressive!",
+      
+      "dialogues": [{
+        "context": "Meeting new friend",
+        "line1_de": "Was sind deine Hobbys?",
+        "line1_ig": "Kedu ihe na-amasị gị?",
+        "line2_de": "Ich spiele gern Fußball!",
+        "line2_ig": "Ịgba bọọlụ na-amasị m!"
+      }]
+    },
+    
+    "lesson-013": {
+      "id": "lesson-013",
+      "title": "Einkaufen & Geld",
+      "titleIgbo": "Ịzụ Ahịa na Ego",
+      "description": "Navigate markets, haggle, handle money",
+      "order": 13,
+      "unitId": "unit-005",
+      "icon": "🛒",
+      "estimatedTime": 25,
+      "xpReward": 35,
+      "vocabularyIds": ["vocab-160", "vocab-161", "vocab-162", "vocab-163", "vocab-164", "vocab-165", "vocab-166", "vocab-167", "vocab-168", "vocab-169", "vocab-170", "vocab-171", "vocab-172", "vocab-173", "vocab-174", "vocab-175", "vocab-176", "vocab-177", "vocab-178", "vocab-179", "vocab-180", "vocab-181"],
+      "prerequisites": ["lesson-012"],
+      
+      "culturalNotes": "Markets are social hubs! Women dominate trading. Haggling is ART - expected, not rude. First price is never final. Build relationships with sellers for better deals. Nkata (basket) traditional, now plastic bags common.",
+      
+      "usageTips": "ALWAYS haggle! Say 'Dị oke ọnụ!' (too expensive!) to start negotiation. Buy multiple items = ask 'Ị ga-ebelata?' (will you reduce?). Count change immediately!",
+      
+      "hagglingScript": {
+        "step1": "Ask price: 'Ego ole ka ọ bụ?'",
+        "step2": "React shocked: 'Dị oke ọnụ!'",
+        "step3": "Offer lower: 'Ka m nye gị [amount]'",
+        "step4": "Walk away if needed - they'll call you back!",
+        "step5": "Meet in middle, shake hands"
+      },
+      
+      "proverbs": [{
+        "igbo": "Ego bụ ike",
+        "german": "Geld ist Macht",
+        "meaning": "Money is power - but use wisely!"
+      }]
+    },
+    
+    "lesson-014": {
+      "id": "lesson-014",
+      "title": "Orte & Wegbeschreibung",
+      "titleIgbo": "Ebe Na Ụzọ",
+      "description": "Ask for and give directions, talk about places",
+      "order": 14,
+      "unitId": "unit-005",
+      "icon": "🗺️",
+      "estimatedTime": 20,
+      "xpReward": 30,
+      "vocabularyIds": ["vocab-182", "vocab-183", "vocab-184", "vocab-185", "vocab-186", "vocab-187", "vocab-188", "vocab-189", "vocab-190", "vocab-191", "vocab-192", "vocab-193", "vocab-194", "vocab-195", "vocab-196", "vocab-197", "vocab-198", "vocab-199", "vocab-200", "vocab-201"],
+      "prerequisites": ["lesson-013"],
+      
+      "culturalNotes": "Obodo (village/hometown) is CORE identity! Everyone knows their obodo. Right hand (aka nri) = clean, use for eating/giving. Left hand (aka ekpe) = unclean tasks. Church = major social center. Mobile banking has transformed access!",
+      
+      "usageTips": "Directions use landmarks, not street names! 'After the big tree, turn right'. Distances relative: 'near' might be 2km walk! Always use right hand for giving/receiving = respect.",
+      
+      "directionPhrases": [
+        "Olee ebe... dị? = Where is...?",
+        "Ọ dị nso = It's near",
+        "Ọ dị anya = It's far",
+        "Gaa n'aka nri = Go to the right",
+        "Gaa n'aka ekpe = Go to the left"
+      ]
+    }
+  }
+}

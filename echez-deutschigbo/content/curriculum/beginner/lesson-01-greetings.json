@@ -1,0 +1,320 @@
+{
+  "id": "lesson-01",
+  "level": "beginner",
+  "order": 1,
+  "title": "Grüße und Begrüßungen",
+  "titleIgbo": "Ekele na Nkwado",
+  "description": "Lerne die grundlegenden Begrüßungen und wie du dich auf Igbo vorstellst.",
+  "estimatedTime": 15,
+  "isPremium": false,
+  "objectives": [
+    "Grundlegende Begrüßungen verstehen und verwenden",
+    "Sich selbst auf Igbo vorstellen",
+    "Nach dem Namen einer Person fragen",
+    "Auf einfache Begrüßungen antworten"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Einführung",
+      "content": "Willkommen zu deiner ersten Igbo-Lektion! In dieser Lektion lernst du, wie man auf Igbo grüßt und sich vorstellt. Begrüßungen sind in der Igbo-Kultur sehr wichtig und zeigen Respekt und Höflichkeit."
+    },
+    {
+      "type": "vocabulary",
+      "title": "Wichtige Wörter",
+      "items": [
+        {
+          "id": "vocab-01",
+          "german": "Hallo",
+          "igbo": "Ndewo",
+          "pronunciation": "n-deh-woh",
+          "audioUrl": "/audio/ndewo.mp3",
+          "example": "Ndewo, kedu ka ị mere?",
+          "exampleTranslation": "Hallo, wie geht es dir?",
+          "notes": "Die häufigste Begrüßung auf Igbo"
+        },
+        {
+          "id": "vocab-02",
+          "german": "Guten Morgen",
+          "igbo": "Ụtụtụ ọma",
+          "pronunciation": "oo-too-too oh-mah",
+          "audioUrl": "/audio/ututu-oma.mp3",
+          "example": "Ụtụtụ ọma, papa",
+          "exampleTranslation": "Guten Morgen, Vater",
+          "notes": "Wird bis etwa 12 Uhr mittags verwendet"
+        },
+        {
+          "id": "vocab-03",
+          "german": "Guten Tag",
+          "igbo": "Ehihie ọma",
+          "pronunciation": "eh-hee-hee-eh oh-mah",
+          "audioUrl": "/audio/ehihie-oma.mp3",
+          "example": "Ehihie ọma, nwanne m",
+          "exampleTranslation": "Guten Tag, mein Bruder/meine Schwester",
+          "notes": "Wird von 12 Uhr bis etwa 18 Uhr verwendet"
+        },
+        {
+          "id": "vocab-04",
+          "german": "Guten Abend",
+          "igbo": "Mgbede ọma",
+          "pronunciation": "m-gbeh-deh oh-mah",
+          "audioUrl": "/audio/mgbede-oma.mp3",
+          "example": "Mgbede ọma, mama",
+          "exampleTranslation": "Guten Abend, Mutter",
+          "notes": "Wird ab etwa 18 Uhr verwendet"
+        },
+        {
+          "id": "vocab-05",
+          "german": "Wie geht es dir?",
+          "igbo": "Kedu ka ị mere?",
+          "pronunciation": "keh-doo kah ee meh-reh",
+          "audioUrl": "/audio/kedu-ka-i-mere.mp3",
+          "example": "Ndewo! Kedu ka ị mere?",
+          "exampleTranslation": "Hallo! Wie geht es dir?",
+          "notes": "Informelle Art, nach dem Wohlbefinden zu fragen"
+        },
+        {
+          "id": "vocab-06",
+          "german": "Mir geht es gut",
+          "igbo": "Adị m mma",
+          "pronunciation": "ah-dee m m-mah",
+          "audioUrl": "/audio/adi-m-mma.mp3",
+          "example": "Adị m mma, daalụ",
+          "exampleTranslation": "Mir geht es gut, danke",
+          "notes": "Standardantwort auf 'Wie geht es dir?'"
+        },
+        {
+          "id": "vocab-07",
+          "german": "Danke",
+          "igbo": "Daalụ",
+          "pronunciation": "dah-ah-loo",
+          "audioUrl": "/audio/daalu.mp3",
+          "example": "Daalụ nke ukwuu",
+          "exampleTranslation": "Vielen Dank",
+          "notes": "Grundlegende Dankesformel"
+        },
+        {
+          "id": "vocab-08",
+          "german": "Bitte / Gern geschehen",
+          "igbo": "Ọ dịghị ihe",
+          "pronunciation": "oh dee-ghee ee-heh",
+          "audioUrl": "/audio/o-dighi-ihe.mp3",
+          "example": "Daalụ! - Ọ dịghị ihe",
+          "exampleTranslation": "Danke! - Gern geschehen",
+          "notes": "Wörtlich: 'Es ist nichts'"
+        },
+        {
+          "id": "vocab-09",
+          "german": "Mein Name ist...",
+          "igbo": "Aha m bụ...",
+          "pronunciation": "ah-hah m boo",
+          "audioUrl": "/audio/aha-m-bu.mp3",
+          "example": "Aha m bụ Chidi",
+          "exampleTranslation": "Mein Name ist Chidi",
+          "notes": "Verwendet, um sich vorzustellen"
+        },
+        {
+          "id": "vocab-10",
+          "german": "Wie heißt du?",
+          "igbo": "Kedụ aha gị?",
+          "pronunciation": "keh-doo ah-hah gee",
+          "audioUrl": "/audio/kedu-aha-gi.mp3",
+          "example": "Kedụ aha gị?",
+          "exampleTranslation": "Wie heißt du?",
+          "notes": "Informelle Art, nach dem Namen zu fragen"
+        },
+        {
+          "id": "vocab-11",
+          "german": "Auf Wiedersehen",
+          "igbo": "Ka ọ dị",
+          "pronunciation": "kah oh dee",
+          "audioUrl": "/audio/ka-o-di.mp3",
+          "example": "Ka ọ dị, hụ gị echi",
+          "exampleTranslation": "Auf Wiedersehen, bis morgen",
+          "notes": "Informelle Verabschiedung"
+        },
+        {
+          "id": "vocab-12",
+          "german": "Bis später",
+          "igbo": "Ka emesia",
+          "pronunciation": "kah eh-meh-see-ah",
+          "audioUrl": "/audio/ka-emesia.mp3",
+          "example": "Ka emesia, nwanne m",
+          "exampleTranslation": "Bis später, mein Bruder/meine Schwester",
+          "notes": "Wird verwendet, wenn man sich bald wiedersieht"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "Grammatik-Hinweise",
+      "content": [
+        {
+          "topic": "Begrüßungen nach Tageszeit",
+          "explanation": "Im Igbo gibt es spezifische Begrüßungen für verschiedene Tageszeiten. Das Muster ist immer: [Tageszeit] + ọma (gut). Zum Beispiel: Ụtụtụ (Morgen) + ọma = Ụtụtụ ọma (Guten Morgen).",
+          "examples": [
+            "Ụtụtụ ọma - Guten Morgen (bis 12 Uhr)",
+            "Ehihie ọma - Guten Tag (12-18 Uhr)",
+            "Mgbede ọma - Guten Abend (ab 18 Uhr)"
+          ]
+        },
+        {
+          "topic": "Personalpronomen",
+          "explanation": "In dieser Lektion hast du zwei wichtige Pronomen kennengelernt: 'm' (ich/mein) und 'gị' (du/dein). Diese werden oft an Wörter angehängt.",
+          "examples": [
+            "Aha m - Mein Name (wörtlich: Name mein)",
+            "Aha gị - Dein Name (wörtlich: Name dein)",
+            "Adị m mma - Mir geht es gut (wörtlich: Bin ich gut)"
+          ]
+        },
+        {
+          "topic": "Höflichkeit",
+          "explanation": "In der Igbo-Kultur ist Höflichkeit sehr wichtig. Es ist üblich, nach dem Wohlbefinden zu fragen, auch bei kurzen Begegnungen. Ältere Menschen werden mit besonderem Respekt behandelt.",
+          "examples": [
+            "Ndewo, kedu ka ị mere? - Höfliche Begrüßung mit Nachfrage",
+            "Daalụ nke ukwuu - Vielen Dank (zeigt mehr Respekt)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "Beispiel-Dialog",
+      "dialogues": [
+        {
+          "title": "Erste Begegnung",
+          "participants": ["Chidi", "Amara"],
+          "lines": [
+            {
+              "speaker": "Chidi",
+              "igbo": "Ndewo!",
+              "german": "Hallo!",
+              "audioUrl": "/audio/dialogue-01-01.mp3"
+            },
+            {
+              "speaker": "Amara",
+              "igbo": "Ndewo! Kedu ka ị mere?",
+              "german": "Hallo! Wie geht es dir?",
+              "audioUrl": "/audio/dialogue-01-02.mp3"
+            },
+            {
+              "speaker": "Chidi",
+              "igbo": "Adị m mma, daalụ. Kedụ aha gị?",
+              "german": "Mir geht es gut, danke. Wie heißt du?",
+              "audioUrl": "/audio/dialogue-01-03.mp3"
+            },
+            {
+              "speaker": "Amara",
+              "igbo": "Aha m bụ Amara. Gị nko?",
+              "german": "Mein Name ist Amara. Und du?",
+              "audioUrl": "/audio/dialogue-01-04.mp3"
+            },
+            {
+              "speaker": "Chidi",
+              "igbo": "Aha m bụ Chidi. Ọ dị mma izute gị.",
+              "german": "Mein Name ist Chidi. Schön, dich kennenzulernen.",
+              "audioUrl": "/audio/dialogue-01-05.mp3"
+            },
+            {
+              "speaker": "Amara",
+              "igbo": "Ọ dị mma izute gị kwa. Ka emesia!",
+              "german": "Schön, dich auch kennenzulernen. Bis später!",
+              "audioUrl": "/audio/dialogue-01-06.mp3"
+            },
+            {
+              "speaker": "Chidi",
+              "igbo": "Ka ọ dị!",
+              "german": "Auf Wiedersehen!",
+              "audioUrl": "/audio/dialogue-01-07.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cultural-note",
+      "title": "Kultureller Hinweis",
+      "content": "In der Igbo-Kultur sind Begrüßungen mehr als nur Höflichkeitsfloskeln. Sie sind ein wichtiger Teil der sozialen Interaktion und zeigen Respekt. Es ist üblich, sich Zeit für Begrüßungen zu nehmen und nach dem Wohlbefinden der Familie zu fragen. Wenn du jemanden triffst, den du kennst, wird erwartet, dass du nicht nur 'Hallo' sagst, sondern auch nach seinem Befinden fragst. Das Überspringen dieser Höflichkeiten kann als unhöflich angesehen werden."
+    },
+    {
+      "type": "practice",
+      "title": "Übungen",
+      "exercises": [
+        {
+          "id": "ex-01",
+          "type": "multiple-choice",
+          "question": "Wie sagst du 'Guten Morgen' auf Igbo?",
+          "options": [
+            "Ndewo",
+            "Ụtụtụ ọma",
+            "Ehihie ọma",
+            "Mgbede ọma"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Ụtụtụ ọma bedeutet 'Guten Morgen' und wird bis etwa 12 Uhr mittags verwendet."
+        },
+        {
+          "id": "ex-02",
+          "type": "multiple-choice",
+          "question": "Was bedeutet 'Kedu ka ị mere?'",
+          "options": [
+            "Wie heißt du?",
+            "Wie geht es dir?",
+            "Auf Wiedersehen",
+            "Danke"
+          ],
+          "correctAnswer": 1,
+          "explanation": "'Kedu ka ị mere?' ist die informelle Art, auf Igbo 'Wie geht es dir?' zu fragen."
+        },
+        {
+          "id": "ex-03",
+          "type": "fill-in-blank",
+          "question": "Vervollständige: Aha m ___ Chidi. (Mein Name ist Chidi)",
+          "correctAnswer": "bụ",
+          "hints": ["Das Wort bedeutet 'ist'"],
+          "explanation": "'bụ' bedeutet 'ist'. 'Aha m bụ' = 'Mein Name ist'"
+        },
+        {
+          "id": "ex-04",
+          "type": "translation",
+          "question": "Übersetze ins Igbo: 'Mir geht es gut, danke'",
+          "correctAnswer": "Adị m mma, daalụ",
+          "acceptableAnswers": ["Adị m mma, daalụ", "Adi m mma, daalu"],
+          "explanation": "'Adị m mma' bedeutet 'Mir geht es gut' und 'daalụ' bedeutet 'danke'."
+        },
+        {
+          "id": "ex-05",
+          "type": "matching",
+          "question": "Ordne die deutschen Wörter den Igbo-Übersetzungen zu:",
+          "pairs": [
+            { "german": "Hallo", "igbo": "Ndewo" },
+            { "german": "Danke", "igbo": "Daalụ" },
+            { "german": "Auf Wiedersehen", "igbo": "Ka ọ dị" },
+            { "german": "Guten Abend", "igbo": "Mgbede ọma" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zusammenfassung",
+      "content": "Herzlichen Glückwunsch! Du hast deine erste Igbo-Lektion abgeschlossen. Du kannst jetzt:\n\n✓ Grundlegende Begrüßungen verwenden (Ndewo, Ụtụtụ ọma, etc.)\n✓ Dich vorstellen (Aha m bụ...)\n✓ Nach dem Namen fragen (Kedụ aha gị?)\n✓ Nach dem Wohlbefinden fragen (Kedu ka ị mere?)\n✓ Auf Begrüßungen antworten (Adị m mma)\n✓ Dich verabschieden (Ka ọ dị)\n\nÜbe diese Phrasen regelmäßig, um sie zu verinnerlichen. In der nächsten Lektion lernst du Zahlen und wie man auf Igbo zählt!"
+    }
+  ],
+  "vocabulary": [
+    "Ndewo",
+    "Ụtụtụ ọma",
+    "Ehihie ọma",
+    "Mgbede ọma",
+    "Kedu ka ị mere?",
+    "Adị m mma",
+    "Daalụ",
+    "Ọ dịghị ihe",
+    "Aha m bụ",
+    "Kedụ aha gị?",
+    "Ka ọ dị",
+    "Ka emesia"
+  ],
+  "nextLesson": "lesson-02",
+  "previousLesson": null
+}

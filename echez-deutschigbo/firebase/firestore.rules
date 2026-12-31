@@ -1,0 +1,102 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    function isPremiumUser() {
+      return isAuthenticated() && 
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.isPremium == true;
+    }
+    
+    // Users collection
+    match /users/{userId} {
+      // Users can read and write their own data
+      allow read: if isOwner(userId);
+      allow create: if isAuthenticated() && request.auth.uid == userId;
+      allow update: if isOwner(userId);
+      allow delete: if false; // Prevent deletion
+    }
+    
+    // User settings subcollection (daily goals, preferences, etc.)
+    match /users/{userId}/settings/{settingId} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId);
+    }
+    
+    // User lesson progress subcollection
+    match /users/{userId}/lessonProgress/{progressId} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId);
+    }
+    
+    // User statistics subcollection
+    match /users/{userId}/stats/{statId} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId);
+    }
+    
+    // User vocabulary progress subcollection
+    match /users/{userId}/vocabulary-progress/{vocabId} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId);
+    }
+    
+    // User progress collection (legacy - kept for backward compatibility)
+    match /users/{userId}/progress/{progressId} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId);
+    }
+    
+    // User achievements collection
+    match /users/{userId}/achievements/{achievementId} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId);
+    }
+    
+    // Lessons collection (read-only for all authenticated users)
+    match /lessons/{lessonId} {
+      allow read: if isAuthenticated();
+      allow write: if false; // Only admins can write (via Firebase Console)
+    }
+    
+    // Vocabulary collection (read-only for all authenticated users)
+    match /vocabulary/{wordId} {
+      allow read: if isAuthenticated();
+      allow write: if false; // Only admins can write
+    }
+    
+    // Premium content - only accessible to premium users
+    match /premium-lessons/{lessonId} {
+      allow read: if isPremiumUser();
+      allow write: if false;
+    }
+    
+    // Public content (accessible to everyone, even unauthenticated)
+    match /public/{document=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+    
+    // Analytics (write-only for authenticated users)
+    match /analytics/{analyticsId} {
+      allow read: if false;
+      allow create: if isAuthenticated();
+      allow update, delete: if false;
+    }
+    
+    // Feedback collection
+    match /feedback/{feedbackId} {
+      allow read: if false; // Only admins can read
+      allow create: if isAuthenticated();
+      allow update, delete: if false;
+    }
+  }
+}

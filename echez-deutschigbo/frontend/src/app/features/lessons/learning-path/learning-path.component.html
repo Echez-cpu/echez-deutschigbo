@@ -1,0 +1,129 @@
+<div class="duolingo-learn-page">
+  
+  <!-- Loading Spinner -->
+  @if (loading()) {
+    <div class="loading-spinner">
+      <div class="spinner"></div>
+      <p>Loading learning path...</p>
+    </div>
+  }
+
+  <!-- Error Message -->
+  @if (error()) {
+    <div class="error-message">
+      <p>{{ error() }}</p>
+      <button (click)="loadData()" class="btn btn-primary">Retry</button>
+    </div>
+  }
+
+  <!-- Main Content (Only show when not loading and no error) -->
+  @if (!loading() && !error()) {
+    <!-- Top Bar with Language Selector & Stats -->
+    <div class="top-bar">
+      <div class="language-selector">
+        <span class="flag">🇩🇪</span>
+        <span class="language-name">Deutsch ↔ Igbo</span>
+      </div>
+      
+      <div class="top-stats">
+        <div class="streak-indicator">
+          <span class="icon">🔥</span>
+          <span class="value">{{ userStats?.currentStreak || 0 }}</span>
+        </div>
+        
+        <div class="xp-indicator">
+          <span class="icon">💎</span>
+          <span class="value">{{ userStats?.totalXP || 0 }}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <div class="main-content">
+      
+      <!-- Left: Learning Path (Vertical Scroll) -->
+      <div class="learning-path-scroll">
+        
+        <!-- Mascot/Welcome Section -->
+        <div class="mascot-section">
+          <div class="mascot-character">🦉</div>
+          <h1>Learn German-Igbo</h1>
+          <p class="mascot-subtitle">Start your journey from A1 to fluency!</p>
+        </div>
+
+        <!-- Units (Vertical Stack) -->
+        <div class="units-path">
+          @for (unit of units; track unit.id; let unitIndex = $index) {
+            <div class="unit-container">
+              
+              <!-- Unit Header -->
+              <button 
+                class="unit-header-btn" 
+                type="button"
+                [class.expanded]="expandedUnits.has(unit.id)"
+                (click)="toggleUnit(unit.id)">
+                <div class="unit-number">Unit {{ unit.order }}</div>
+                <div class="unit-info">
+                  <h2>{{ unit.title }}</h2>
+                  <p class="unit-description">{{ unit.description }}</p>
+                  <div class="unit-progress-bar">
+                    <div class="fill" [style.width.%]="getUnitProgressPercentage(unit.id)"></div>
+                  </div>
+                </div>
+                <div class="unit-icon-large">{{ unit.icon }}</div>
+              </button>
+
+              <!-- Lessons (Vertical Path with Zig-Zag) -->
+              @if (expandedUnits.has(unit.id)) {
+                <div class="lessons-path">
+                  @for (lesson of lessonsByUnit.get(unit.id) || []; track lesson.id; let i = $index) {
+                    
+                    <!-- Connection Line -->
+                    @if (i > 0) {
+                      <div class="path-connector" [class]="'connector-' + getLessonPosition(i)"></div>
+                    }
+                    
+                    <!-- Lesson Node -->
+                    <app-lesson-node
+                      [lesson]="lesson"
+                      [progress]="getLessonProgress(lesson.id)"
+                      [unlocked]="isLessonUnlocked(lesson.id)"
+                      [position]="getLessonPosition(i)"
+                      (lessonClick)="onLessonClick($event)">
+                    </app-lesson-node>
+
+                    <!-- Treasure Chest (Every 5 lessons) -->
+                    @if ((i + 1) % 5 === 0 && i !== (lessonsByUnit.get(unit.id)?.length || 0) - 1) {
+                      <div class="treasure-chest" [class.unlocked]="isTreasureUnlocked(lesson.id)">
+                        <span class="chest-icon">🏆</span>
+                        <span class="chest-label">Unit Review</span>
+                      </div>
+                    }
+                  }
+                </div>
+              }
+            </div>
+          }
+        </div>
+
+        <!-- Continue Learning Button (Bottom) -->
+        <div class="continue-section">
+          <button class="btn-continue" type="button" (click)="continueToNextLesson()">
+            <span>Continue Learning</span>
+            <span class="arrow">→</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Right: Sidebar (Use computed dailyGoalData) -->
+      <app-daily-goals-sidebar
+        [userStats]="userStats"
+        [dailyGoalData]="dailyGoalData()"
+        (goalChanged)="updateDailyGoal($event)">
+      </app-daily-goals-sidebar>
+
+    </div>
+  }
+</div>
+

@@ -1,0 +1,23 @@
+id,german,igbo,pronunciation,category,difficulty,example_de,example_ig,cultural_notes,tags
+vocab-160,Markt,Ahịa,ah-hee-ah,shopping,beginner,Ich gehe zum Markt,Ana m aga ahịa,"Market central to commerce. Women dominate!",shopping;place;culture
+vocab-161,Geschäft,Ụlọ ahịa,oo-loh ah-hee-ah,shopping,beginner,Geschäft geöffnet,Ụlọ ahịa emeghe,"Shop. Modern vs traditional open-air.",shopping;place
+vocab-162,kaufen,Ịzụta,ee-zoo-tah,shopping,beginner,Ich kaufe,Ana m azụta,"Buying. Haggling expected!",shopping;action;culture
+vocab-163,verkaufen,Ire,ee-reh,shopping,beginner,Er verkauft,Ọ na-ere,"Selling. Igbo traders successful globally!",shopping;action;culture
+vocab-164,Geld,Ego,eh-goh,shopping,beginner,Ich habe kein Geld,Enweghị m ego,"Money. Ego bụ ike (money = power)!",shopping;currency;culture
+vocab-165,Naira,Naira,ny-rah,shopping,beginner,Hundert Naira,Naira otu narị,"Nigerian currency ₦. Very volatile!",shopping;currency
+vocab-166,Kobo,Kobo,koh-boh,shopping,beginner,Fünfzig Kobo,Kobo iri ise,"Naira subunit. Rarely used now.",shopping;currency
+vocab-167,teuer,Dị oke ọnụ,dee oh-keh oh-noo,shopping,beginner,Das ist teuer,Nke a dị oke ọnụ,"Expensive. Say this to get discount!",shopping;price;haggling
+vocab-168,billig,Dị ọnụ ala,dee oh-noo ah-lah,shopping,beginner,Das ist billig,Nke a dị ọnụ ala,"Cheap. Low price. Good value!",shopping;price
+vocab-169,Preis,Ọnụ ahịa,oh-noo ah-hee-ah,shopping,beginner,Was ist der Preis?,Ego ole ka ọ bụ?,"Price. Asking vs final different!",shopping;price;culture
+vocab-170,bezahlen,Ịkwụ ụgwọ,ee-kwoo oo-gwoh,shopping,beginner,Ich bezahle,Ana m akwụ ụgwọ,"Paying. Pay promptly for reputation!",shopping;action
+vocab-171,Wechselgeld,Mgbanwe ego,m-gbahn-weh eh-goh,shopping,beginner,Wo ist Wechselgeld?,Olee mgbanwe ego m?,"Change. Always count it!",shopping;currency
+vocab-172,Tasche,Akpa,ah-kpah,shopping,beginner,Meine Tasche,Akpa m,"Bag/pocket. Akpa ego = wallet.",shopping;item
+vocab-173,Korb,Nkata,n-kah-tah,shopping,beginner,Ein Korb,Otu nkata,"Traditional woven basket.",shopping;item;traditional;culture
+vocab-174,Ware,Ngwọ ahịa,n-gwoh ah-hee-ah,shopping,beginner,Gute Waren,Ngwọ ahịa dị mma,"Goods. Inspect before buying!",shopping;item
+vocab-175,Verkäufer,Onye na-ere ahịa,oh-nyeh nah-eh-reh ah-hee-ah,shopping,beginner,Der Verkäufer,Onye na-ere ahịa,"Seller. Build relationships!",shopping;person
+vocab-176,Kunde,Onye ahịa,oh-nyeh ah-hee-ah,shopping,beginner,Der Kunde,Onye ahịa,"Customer. Repeat = better prices!",shopping;person
+vocab-177,öffnen,Imepe,ee-meh-peh,shopping,beginner,Öffne Geschäft,Mepe ụlọ ahịa,"Open. Markets open 6-7am.",shopping;action
+vocab-178,schließen,Imechi,ee-meh-chee,shopping,beginner,Schließ die Tür,Mechie ọnụ ụzọ,"Close. Markets close 6-7pm.",shopping;action
+vocab-179,Rabatt,Mbelata,m-beh-lah-tah,shopping,intermediate,Gibst du Rabatt?,Ị ga-ebelata?,"Discount. Always ask!",shopping;price;haggling;culture
+vocab-180,umsonst,N'efu,n-eh-foo,shopping,beginner,Das ist umsonst,Nke a bụ n'efu,"Free. Efu = waste/vain.",shopping;price
+vocab-181,wertvoll,Bara uru,bah-rah oo-roo,shopping,beginner,Das ist wertvoll,Nke a bara uru,"Valuable. Has use/benefit!",shopping;quality

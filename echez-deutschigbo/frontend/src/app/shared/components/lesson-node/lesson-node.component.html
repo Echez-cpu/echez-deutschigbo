@@ -1,0 +1,28 @@
+<div class="lesson-node-container" [class]="'position-' + position">
+  <button 
+    class="lesson-node"
+    [class]="getNodeStateClass()"
+    [disabled]="!unlocked"
+    (click)="handleClick()">
+    
+    <div class="node-content">
+      @if (unlocked) {
+        <span class="lesson-icon">{{ lesson.icon }}</span>
+      } @else {
+        <span class="lock-icon">🔒</span>
+      }
+    </div>
+
+    <!-- Crown/Star Indicator -->
+    @if (showCrown()) {
+      <div class="completion-crown">
+        <span>{{ getCrownIcon() }}</span>
+      </div>
+    }
+  </button>
+
+  <!-- Lesson Title (Shows on Hover) -->
+  <div class="lesson-title-tooltip">
+    {{ lesson.title }}
+  </div>
+</div>

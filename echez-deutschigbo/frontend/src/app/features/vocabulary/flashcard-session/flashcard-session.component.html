@@ -1,0 +1,121 @@
+<div class="flashcard-session">
+  <div class="container-sm">
+    <!-- Session Active -->
+    <div *ngIf="!sessionComplete()" class="session-active">
+      <!-- Progress Bar -->
+      <div class="progress-section">
+        <div class="progress-info">
+          <span class="progress-text">
+            Karte {{ currentIndex() + 1 }} von {{ vocabularyList().length }}
+          </span>
+          <span class="cards-remaining">
+            {{ cardsRemaining() }} verbleibend
+          </span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" [style.width.%]="progress()"></div>
+        </div>
+      </div>
+
+      <!-- Flashcard -->
+      <div class="card-container" *ngIf="currentVocabulary()">
+        <app-flashcard
+          [vocabulary]="currentVocabulary()!"
+          [showAnswer]="showAnswer()"
+          [mode]="'review'"
+          (flip)="onFlipCard()"
+          (playAudio)="onPlayAudio($event)">
+        </app-flashcard>
+      </div>
+
+      <!-- Answer Actions -->
+      <div class="answer-actions">
+        <div *ngIf="!showAnswer()" class="show-answer-section">
+          <button class="btn btn-primary btn-lg" (click)="onShowAnswer()">
+            Antwort zeigen
+          </button>
+        </div>
+
+        <div *ngIf="showAnswer()" class="rate-buttons">
+          <p class="rate-prompt">Wie gut kanntest du diese Karte?</p>
+          <div class="confidence-grid">
+            <button
+              *ngFor="let conf of confidenceValues"
+              class="confidence-btn"
+              [style.border-color]="getConfidenceColor(conf)"
+              (click)="onRateCard(conf)">
+              <span class="confidence-number">{{ conf }}</span>
+              <span class="confidence-label">{{ confidenceLabels[conf] }}</span>
+            </button>
+          </div>
+          <div class="confidence-legend">
+            <small>1 = Komplett vergessen | 3 = Gut | 5 = Perfekt</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Session Complete -->
+    <div *ngIf="sessionComplete()" class="session-complete">
+      <div class="completion-header">
+        <div class="completion-icon">🎉</div>
+        <h1>Glückwunsch!</h1>
+        @if (lessonId()) {
+          <p>Du hast die Lektion abgeschlossen und {{ sessionSummary().accuracy >= 60 ? '+10 XP' : 'Erfahrung' }} verdient!</p>
+        } @else {
+          <p>Du hast die Lernsitzung abgeschlossen!</p>
+        }
+      </div>
+
+      <div class="summary-stats">
+        <div class="stat-card">
+          <div class="stat-value">{{ sessionSummary().totalCards }}</div>
+          <div class="stat-label">Karten gelernt</div>
+        </div>
+        <div class="stat-card success">
+          <div class="stat-value">{{ sessionSummary().correctCards }}</div>
+          <div class="stat-label">Richtig</div>
+        </div>
+        <div class="stat-card error">
+          <div class="stat-value">{{ sessionSummary().incorrectCards }}</div>
+          <div class="stat-label">Wiederholen</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">{{ sessionSummary().accuracy }}%</div>
+          <div class="stat-label">Genauigkeit</div>
+        </div>
+      </div>
+
+      <div class="time-stats">
+        <div class="time-item">
+          <strong>Gesamtzeit:</strong>
+          <span>{{ Math.floor(sessionSummary().totalTime / 60) }}m {{ sessionSummary().totalTime % 60 }}s</span>
+        </div>
+        <div class="time-item">
+          <strong>Durchschnitt pro Karte:</strong>
+          <span>{{ sessionSummary().averageTimePerCard }}s</span>
+        </div>
+      </div>
+
+      <div class="completion-actions">
+        <button class="btn btn-primary btn-lg" (click)="restartSession()">
+          🔄 Nochmal üben
+        </button>
+        @if (lessonId()) {
+          <button class="btn btn-outline btn-lg" (click)="goToDashboard()">
+            ← Zurück zu Lektionen
+          </button>
+        } @else {
+          <button class="btn btn-outline btn-lg" (click)="goToVocabularyList()">
+            Vokabeln durchsuchen
+          </button>
+        }
+        @if (!lessonId()) {
+          <button class="btn btn-secondary" (click)="goToDashboard()">
+            Zum Dashboard
+          </button>
+        }
+      </div>
+    </div>
+  </div>
+</div>

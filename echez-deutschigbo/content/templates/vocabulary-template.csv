@@ -1,0 +1,16 @@
+id,german,igbo,pronunciation,category,difficulty,example_de,example_ig,cultural_notes,tags
+vocab-XXX,German word,Igbo translation,pronunciation-guide,category,beginner,Example in German,Example in Igbo,Add your cultural insights here!,tag1;tag2;tag3
+
+# TEMPLATE INSTRUCTIONS:
+# 1. Fill in vocabulary starting from vocab-100 (next available ID)
+# 2. Pronunciation: Use simple phonetic guide (e.g., ee-hoo ee-gweh)
+# 3. Categories: weather, time, hobbies, shopping, places, verbs, adjectives, etc.
+# 4. Difficulty: beginner, intermediate, advanced
+# 5. Cultural notes: YOUR NATIVE SPEAKER KNOWLEDGE - this is gold!
+# 6. Tags: semicolon-separated for filtering
+
+# EXAMPLE ENTRIES:
+vocab-100,Wetter,Ihu igwe,ee-hoo ee-gweh,weather,beginner,Wie ist das Wetter?,Kedu ka ihu igwe dị?,"Weather discussions are important during farming seasons. Use to start casual conversations.",weather;daily
+vocab-101,Sonne,Anyanwụ,ah-nyahn-woo,weather,beginner,Die Sonne scheint,Anyanwụ na-acha,"Anyanwụ is also traditional Igbo deity representing life. Very important in cosmology.",weather;nature;spiritual
+
+# YOUR CONTENT STARTS HERE (delete template rows above):

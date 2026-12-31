@@ -1,0 +1,21 @@
+id,german,igbo,pronunciation,category,difficulty,example_de,example_ig,cultural_notes,tags
+vocab-182,Ort,Ebe,eh-beh,places,beginner,An diesem Ort,N'ebe a,"Place. Ebe ọ bụla = anywhere.",places;location
+vocab-183,Haus,Ụlọ,oo-loh,places,beginner,Mein Haus,Ụlọ m,"House. More than building - family lineage!",places;building;culture
+vocab-184,Straße,Okporo ụzọ,oh-kpoh-roh oo-zoh,places,beginner,Auf der Straße,N'okporo ụzọ,"Street. Big path. Roads vary quality!",places;location
+vocab-185,Dorf,Obodo,oh-boh-doh,places,beginner,Mein Dorf,Obodo m,"Village/homeland. Critical identity!",places;location;culture
+vocab-186,Stadt,Obodo ukwu,oh-boh-doh oo-kwoo,places,beginner,Große Stadt,Obodo ukwu,"Big city. Lagos, Enugu, Onitsha.",places;location
+vocab-187,Kirche,Ụka,oo-kah,places,beginner,In der Kirche,N'ụka,"Church. Important social center!",places;building;culture
+vocab-188,Schule,Ụlọ akwụkwọ,oo-loh ah-kwoo-kwoh,places,beginner,Die Schule,Ụlọ akwụkwọ,"School. Book house. Education valued!",places;building;culture
+vocab-189,Krankenhaus,Ụlọ ọgwụ,oo-loh oh-gwoo,places,beginner,Im Krankenhaus,N'ụlọ ọgwụ,"Hospital. Medicine house.",places;building
+vocab-190,Bank,Ụlọ akụ,oo-loh ah-koo,places,beginner,Zur Bank gehen,Ịga ụlọ akụ,"Bank. Wealth house. Mobile banking huge!",places;building
+vocab-191,Restaurant,Ebe oriri,eh-beh oh-ree-ree,places,beginner,Im Restaurant,N'ebe oriri,"Restaurant. Try local bukka!",places;building;culture
+vocab-192,hier,Ebe a,eh-beh ah,places,beginner,Hier bin ich,Anọ m ebe a,"Here. This place. Very common.",places;direction
+vocab-193,dort,Ebe ahụ,eh-beh ah-hoo,places,beginner,Dort drüben,N'ebe ahụ,"There. That place. Point!",places;direction
+vocab-194,links,Aka ekpe,ah-kah eh-kpeh,places,beginner,Nach links,N'aka ekpe,"Left hand. Unclean tasks!",places;direction;culture
+vocab-195,rechts,Aka nri,ah-kah n-ree,places,beginner,Nach rechts,N'aka nri,"Right hand. Clean. Use for eating!",places;direction;culture
+vocab-196,nahe,Nso,n-soh,places,beginner,Ganz nahe,Dị nso nso,"Near. Nso nso = very near.",places;distance
+vocab-197,weit,Anya,ah-nyah,places,beginner,Sehr weit,Dị anya,"Far. Anya also means eye.",places;distance
+vocab-198,Norden,Ugwu,oo-gwoo,places,intermediate,Im Norden,N'ugwu,"North. Also hill. Different culture.",places;direction
+vocab-199,Süden,Ndịda,n-dee-dah,places,intermediate,Im Süden,Na ndịda,"South. More Christian, coastal.",places;direction
+vocab-200,Osten,Ọwụwa anyanwụ,oh-woo-wah ah-nyahn-woo,places,intermediate,Im Osten,N'ọwụwa anyanwụ,"East. Sunrise direction!",places;direction
+vocab-201,Westen,Ọdịda anyanwụ,oh-dee-dah ah-nyahn-woo,places,intermediate,Im Westen,N'ọdịda anyanwụ,"West. Sunset direction!",places;direction

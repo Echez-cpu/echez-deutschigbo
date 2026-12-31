@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "created": "2024-01-15",
+    "author": "Native Speaker - Add Your Name!",
+    "description": "Lesson templates for Units 4-7 (Lessons 9-20)"
+  },
+  
+  "lessons": {
+    "lesson-009": {
+      "id": "lesson-009",
+      "title": "Wetter & Jahreszeiten",
+      "titleIgbo": "Ihu Igwe na Oge",
+      "description": "Talk about weather and seasons",
+      "order": 9,
+      "unitId": "unit-004",
+      "icon": "🌦️",
+      "estimatedTime": 20,
+      "xpReward": 30,
+      "vocabularyIds": ["vocab-100", "vocab-101", "vocab-102", "vocab-103", "vocab-104", "vocab-105", "vocab-106", "vocab-107", "vocab-108", "vocab-109"],
+      "prerequisites": ["lesson-008"],
+      
+      "culturalNotes": "Two main seasons: Ọkọchị (dry, Nov-Mar) and Ụdụ mmiri (rainy, Apr-Oct). Weather tied to farming. Anyanwụ (sun) is also traditional deity!",
+      
+      "usageTips": "Weather = small talk opener. Relate to farming, travel, market access. Harmattan season (Dec-Feb) brings dusty winds from Sahara.",
+      
+      "pronunciationTips": "Ọkọchị vs Oyi: The 'ọ' with dot is different from 'o'. Ọ is more open. Double 'm' in mmiri = hold longer.",
+      
+      "proverbs": [{
+        "igbo": "Mgbe mmiri na-ezo ka a na-akpa ụlọ",
+        "german": "Man repariert das Dach, während es regnet",
+        "meaning": "Prepare in good times for bad times"
+      }]
+    },
+    
+    "lesson-010": {
+      "id": "lesson-010",
+      "title": "Tage & Zeit",
+      "titleIgbo": "Ụbọchị na Oge",
+      "description": "Days, traditional 4-day week, time expressions",
+      "order": 10,
+      "unitId": "unit-004",
+      "icon": "📅",
+      "estimatedTime": 25,
+      "xpReward": 35,
+      "vocabularyIds": ["vocab-110", "vocab-111", "vocab-112", "vocab-113", "vocab-114", "vocab-115", "vocab-116", "vocab-117", "vocab-118", "vocab-119", "vocab-120", "vocab-121", "vocab-122", "vocab-123", "vocab-124", "vocab-125", "vocab-126", "vocab-127", "vocab-128"],
+      "prerequisites": ["lesson-009"],
+      
+      "culturalNotes": "Traditional 4-day week: Eke-Orie-Afọ-Nkwọ. Markets rotate. People named after birth day! Western 7-day week coexists. Elders use traditional, youth use Western.",
+      
+      "usageTips": "Saturday = wedding day! Sunday = church day. Making appointments: urban people use Western days, villages use traditional cycle.",
+      
+      "proverbs": [{
+        "igbo": "Echi dị ime",
+        "german": "Morgen ist schwanger",
+        "meaning": "The future is uncertain, full of possibilities"
+      }]
+    },
+    
+    "lesson-011": {
+      "id": "lesson-011",
+      "title": "Tagesablauf",
+      "titleIgbo": "Ihe Anyị Na-eme Kwa Ụbọchị",
+      "description": "Daily routines and activities",
+      "order": 11,
+      "unitId": "unit-004",
+      "icon": "⏰",
+      "estimatedTime": 20,
+      "xpReward": 30,
+      "vocabularyIds": ["vocab-129", "vocab-130", "vocab-131", "vocab-132", "vocab-137", "vocab-138", "vocab-139"],
+      "prerequisites": ["lesson-010"],
+      
+      "culturalNotes": "Extended family lives together. Morning = greet everyone! Evening = family dinner time. 'African time' vs 'European time' - context matters!",
+      
+      "usageTips": "Use 'Ana m...' for routines (I usually...). 'Bịa n'oge' = come on time (European punctuality). Social events: 30 min late = acceptable!"
+    }
+  }
+}

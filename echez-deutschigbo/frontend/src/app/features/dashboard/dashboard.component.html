@@ -1,0 +1,119 @@
+<div class="dashboard">
+  <div class="container">
+    <!-- Loading Spinner -->
+    @if (loading()) {
+      <div class="loading-spinner">
+        <div class="spinner"></div>
+        <p>Loading your dashboard...</p>
+      </div>
+    }
+
+    <!-- Error Message -->
+    @if (error()) {
+      <div class="error-message">
+        <p>{{ error() }}</p>
+        <button (click)="loadStats()" class="btn btn-primary">Retry</button>
+      </div>
+    }
+
+    <!-- Dashboard Content -->
+    @if (!loading() && !error()) {
+      <!-- Welcome Section -->
+      <div class="welcome-section">
+        <h1>Willkommen zurück, {{ authService.userProfile()?.displayName }}! 👋</h1>
+        <p>Bereit, deine Igbo-Lernreise fortzusetzen?</p>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">📚</div>
+          <div class="stat-info">
+            <h3>{{ lessonsCompleted() }}</h3>
+            <p>Lektionen abgeschlossen</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">🔥</div>
+          <div class="stat-info">
+            <h3>{{ userStats?.currentStreak || 0 }}</h3>
+            <p>Tage Streak</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-info">
+            <h3>{{ userStats?.totalXP || 0 }}</h3>
+            <p>XP gesammelt</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">📖</div>
+          <div class="stat-info">
+            <h3>99</h3>
+            <p>Vokabeln verfügbar</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Cards -->
+      <div class="action-section">
+        @if (nextLesson) {
+          <div class="action-card primary">
+            <div class="action-content">
+              <h2>{{ nextLesson.icon }} {{ nextLesson.title }}</h2>
+              <p>{{ nextLesson.description }}</p>
+              <a [routerLink]="['/lessons', nextLesson.id]" class="btn btn-primary btn-lg">Lektion starten →</a>
+            </div>
+            <div class="action-illustration">🎯</div>
+          </div>
+        } @else {
+          <div class="action-card primary">
+            <div class="action-content">
+              <h2>🎴 Vokabeln lernen</h2>
+              <p>Starte eine Flashcard-Session und lerne Deutsch-Igbo Wörter</p>
+              <a routerLink="/flashcards" [queryParams]="{count: 10}" class="btn btn-primary btn-lg">10 Karten üben →</a>
+            </div>
+            <div class="action-illustration">📚</div>
+          </div>
+        }
+
+        <div class="quick-actions">
+          <div class="quick-action-card">
+            <div class="quick-action-icon">📖</div>
+            <h3>Alle Vokabeln</h3>
+            <p>Durchsuche alle Deutsch-Igbo Wörter</p>
+            <a routerLink="/vocabulary" class="btn btn-outline">Anschauen</a>
+          </div>
+
+          <div class="quick-action-card">
+            <div class="quick-action-icon">📚</div>
+            <h3>Alle Lektionen</h3>
+            <p>Entdecke strukturierte Lektionen</p>
+            <a routerLink="/lessons" class="btn btn-outline">Anschauen</a>
+          </div>
+
+          <div class="quick-action-card">
+            <div class="quick-action-icon">🏆</div>
+            <h3>Erfolge</h3>
+            <p>Verdiene Abzeichen und Belohnungen</p>
+            <button class="btn btn-outline" disabled>Bald verfügbar</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Banner -->
+      <div class="info-banner">
+        <div class="info-icon">💡</div>
+        <div class="info-content">
+          <h3>Tipp: Tägliches Üben ist der Schlüssel!</h3>
+          <p>Versuche, jeden Tag mindestens 10-15 Minuten zu lernen, um die besten Ergebnisse zu erzielen.</p>
+        </div>
+      </div>
+    }
+  </div>
+</div>
+

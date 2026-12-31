@@ -1,0 +1,106 @@
+<div class="vocabulary-list">
+  <div class="container">
+    <!-- Header -->
+    <div class="page-header">
+      <h1>📚 Vokabeln</h1>
+      <p>Durchsuche alle Deutsch-Igbo Wörter</p>
+    </div>
+
+    <!-- Filters & Actions -->
+    <div class="controls">
+      <div class="filters">
+        <div class="filter-group">
+          <label>Schwierigkeit:</label>
+          <select [(ngModel)]="selectedDifficulty" (change)="onFilterChange()" class="filter-select">
+            <option *ngFor="let level of difficulties" [value]="level">
+              {{ getDifficultyLabel(level) }}
+            </option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Kategorie:</label>
+          <select [(ngModel)]="selectedCategory" (change)="onFilterChange()" class="filter-select">
+            <option *ngFor="let cat of categories" [value]="cat">
+              {{ getCategoryLabel(cat) }}
+            </option>
+          </select>
+        </div>
+
+        <div class="search-box">
+          <input
+            type="text"
+            placeholder="Suche nach Wörtern..."
+            [value]="searchQuery()"
+            (input)="onSearch($any($event.target).value)"
+            class="search-input">
+        </div>
+      </div>
+
+      <div class="action-buttons">
+        <button class="btn btn-primary" (click)="startFlashcardSession(10)">
+          🎯 10 Karten üben
+        </button>
+        <button class="btn btn-outline" (click)="startFlashcardSession(20)">
+          20 Karten üben
+        </button>
+      </div>
+    </div>
+
+    <!-- Results Count -->
+    <div class="results-info">
+      <p>{{ filteredVocabulary().length }} Wörter gefunden</p>
+    </div>
+
+    <!-- Vocabulary Grid -->
+    <div *ngIf="!isLoading()" class="vocab-grid">
+      <div *ngFor="let vocab of filteredVocabulary()" class="vocab-card">
+        <div class="vocab-header">
+          <span class="difficulty-badge" [style.background-color]="getDifficultyColor(vocab.difficulty)">
+            {{ vocab.difficulty }}
+          </span>
+          <div class="audio-buttons">
+            <button class="audio-mini" (click)="playAudio(vocab, 'german')" title="Play German">
+              🔊 DE
+            </button>
+            <button class="audio-mini" (click)="playAudio(vocab, 'igbo')" title="Play Igbo">
+              🔊 IG
+            </button>
+          </div>
+        </div>
+
+        <div class="vocab-content">
+          <div class="word-pair">
+            <div class="language-section">
+              <span class="lang-label">🇩🇪</span>
+              <strong class="word">{{ vocab.german }}</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="language-section">
+              <span class="lang-label">🇳🇬</span>
+              <strong class="word">{{ vocab.igbo }}</strong>
+            </div>
+          </div>
+
+          <p class="pronunciation">{{ vocab.pronunciation }}</p>
+
+          <div *ngIf="vocab.category" class="category-tag">
+            {{ getCategoryLabel(vocab.category) }}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Loading State -->
+    <div *ngIf="isLoading()" class="loading-state">
+      <div class="spinner"></div>
+      <p>Lade Vokabeln...</p>
+    </div>
+
+    <!-- Empty State -->
+    <div *ngIf="!isLoading() && filteredVocabulary().length === 0" class="empty-state">
+      <p>❌ Keine Vokabeln gefunden</p>
+      <p>Versuche andere Filter oder Suchbegriffe.</p>
+    </div>
+  </div>
+</div>

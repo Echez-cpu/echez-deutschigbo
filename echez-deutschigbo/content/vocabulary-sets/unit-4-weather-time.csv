@@ -1,0 +1,41 @@
+id,german,igbo,pronunciation,category,difficulty,example_de,example_ig,cultural_notes,tags
+vocab-100,Wetter,Ihu igwe,ee-hoo ee-gweh,weather,beginner,Wie ist das Wetter?,Kedu ka ihu igwe dị?,"Weather discussions important during farming seasons.",weather;daily
+vocab-101,Sonne,Anyanwụ,ah-nyahn-woo,weather,beginner,Die Sonne scheint,Anyanwụ na-acha,"Anyanwụ also traditional deity representing life.",weather;nature;spiritual
+vocab-102,Regen,Mmiri ozuzo,mmee-ree oh-zoo-zoh,weather,beginner,Es regnet heute,Mmiri na-ezo taa,"Rainy season April-October. Critical for yam farming.",weather;nature
+vocab-103,Wind,Ifufe,ee-foo-feh,weather,beginner,Der Wind weht stark,Ifufe na-efe ike,"Fishermen on Niger River watch wind patterns.",weather;nature
+vocab-104,Wolke,Igwe ojii,ee-gweh oh-jee,weather,beginner,Viele Wolken,Igwe ojii dị ọtụtụ,"Literally 'dark sky'. Igwe means sky/iron/metal.",weather;nature
+vocab-105,heiß,Ọkụ,oh-koo,weather,beginner,Es ist sehr heiß,Ọ na-ekpo ọkụ nke ukwuu,"Ọkụ also means fire. Nigeria tropical, heat common.",weather;temperature
+vocab-106,kalt,Oyi,oh-yee,weather,beginner,Es ist kalt,Oyi na-atụ,"Cold rare in Igboland. Used for cold water/harmattan.",weather;temperature
+vocab-107,warm,Ọkụ ọkụ,oh-koo oh-koo,weather,beginner,Das Wetter ist warm,Ihu igwe na-ekpo ọkụ,"Reduplication for emphasis - common in Igbo.",weather;temperature
+vocab-108,Trockenzeit,Ọkọchị,oh-koh-chee,weather,beginner,Trockenzeit beginnt,Ọkọchị na-amalite,"November-March. Good for building, festivals, travel.",weather;season;culture
+vocab-109,Regenzeit,Ụdụ mmiri,oo-doo mmee-ree,weather,beginner,Regenzeit ist da,Ụdụ mmiri abịala,"April-October. Planting time. Roads difficult.",weather;season;culture
+vocab-110,Montag,Mọnde,mon-deh,time,beginner,Heute ist Montag,Taa bụ Mọnde,"English loanword adapted to Igbo phonology.",time;days
+vocab-111,Dienstag,Tuzdee,tooz-dee,time,beginner,Am Dienstag,Na Tuzdee,"Tuesday adapted. Phonological changes fit Igbo.",time;days
+vocab-112,Mittwoch,Wenezdee,wenz-dee,time,beginner,Mittwochs gehe ich,Na Wenezdee ana m aga,"Wednesday. Young people use more than elders.",time;days
+vocab-113,Donnerstag,Tọọzdee,tohz-dee,time,beginner,Jeden Donnerstag,Tọọzdee ọ bụla,"Thursday. Dots (ọ/ụ) = different vowels!",time;days
+vocab-114,Freitag,Fraịde,fry-deh,time,beginner,Am Freitag,Na Fraịde,"Friday. Market day in many towns.",time;days
+vocab-115,Samstag,Satọde,sah-toh-deh,time,beginner,Samstag Lieblingstag,Satọde bụ ụbọchị kacha amasị m,"Saturday. Wedding day! Most Igba nkwu on Saturdays.",time;days;culture
+vocab-116,Sonntag,Sọnde,son-deh,time,beginner,Am Sonntag,Na Sọnde,"Sunday - church day. Christianity very important.",time;days;culture
+vocab-117,Eke,Eke,eh-keh,time,beginner,Heute ist Eke,Taa bụ Eke,"Traditional market day. People named after birth day.",time;traditional;culture
+vocab-118,Orie,Orie,oh-ree-eh,time,beginner,Am Orie Tag,N'ụbọchị Orie,"Traditional market day. 4-day cycle predates colonial.",time;traditional;culture
+vocab-119,Afọ,Afọ,ah-foh,time,beginner,Afọ ist heute,Taa bụ Afọ,"Market day. Also means year/stomach! Tone matters.",time;traditional;culture
+vocab-120,Nkwọ,Nkwọ,n-kwoh,time,beginner,Am Nkwọ Tag,N'ụbọchị Nkwọ,"Market day. Eke-Orie-Afọ-Nkwọ. Markets rotate towns.",time;traditional;culture
+vocab-121,Morgen,Ụtụtụ,oo-too-too,time,beginner,Guten Morgen,Ụtụtụ ọma,"Common greeting until 11am. Reply: Ụtụtụ ọma.",time;daily;greeting
+vocab-122,Nachmittag,Ehihie,eh-hee-hee-eh,time,beginner,Am Nachmittag,N'ehihie,"Noon - hottest part. Traditional siesta time.",time;daily
+vocab-123,Abend,Mgbede,m-gbeh-deh,time,beginner,Guten Abend,Mgbede ọma,"Evening greeting from 5pm. Family time, dinner.",time;daily;greeting
+vocab-124,Nacht,Abalị,ah-bah-lee,time,beginner,Gute Nacht,Abalị ọma,"Night greeting. Folklore: spirits move at night!",time;daily;greeting;culture
+vocab-125,heute,Taa,tah,time,beginner,Was machst du heute?,Kedu ihe ị na-eme taa?,"Very common word. Short, high tone.",time;common
+vocab-126,gestern,Ụnyahụ,oo-nyah-hoo,time,beginner,Gestern war ich,Ụnyahụ anọ m,"Recent past. Yesterday's events.",time;common
+vocab-127,morgen,Echi,eh-chee,time,beginner,Bis morgen,Ruo echi,"Tomorrow. Proverb: Echi dị ime (tomorrow is pregnant).",time;common;proverb
+vocab-128,jetzt,Ugbu a,oo-gboo ah,time,beginner,Komm jetzt!,Bịa ugbu a!,"Right now. U-gbu a = this-kill now (urgent!).",time;common
+vocab-129,Woche,Izu,ee-zoo,time,beginner,Eine Woche,Otu izu,"7-day week. Izu ụka = Sunday (church week).",time;duration
+vocab-130,Monat,Ọnwa,oh-nwah,time,beginner,Nächsten Monat,Ọnwa ọzọ,"Month. Also means moon! Lunar calendar traditional.",time;duration
+vocab-131,Jahr,Afọ,ah-foh,time,beginner,Dieses Jahr,Afọ a,"Year. Also stomach and market day! Context key.",time;duration
+vocab-132,Jahreszeit,Oge,oh-geh,time,beginner,Welche Jahreszeit?,Olee oge?,"Season/time. Oge versatile: season, time, period.",time;season
+vocab-133,Frühling,Oge opupu ihe,oh-geh oh-poo-poo ee-heh,time,intermediate,Im Frühling,N'oge opupu ihe,"Spring - things sprouting. Western concept.",time;season
+vocab-134,Sommer,Oge ọkọchị,oh-geh oh-koh-chee,time,beginner,Im Sommer,N'oge ọkọchị,"Dry season. Best for travel and events.",time;season
+vocab-135,Herbst,Oge mgbochi,oh-geh m-gboh-chee,time,intermediate,Im Herbst,N'oge mgbochi,"Harvest season. Yam festival (Iri ji) time!",time;season;culture
+vocab-136,Winter,Oge oyi,oh-geh oh-yee,time,beginner,Im Winter,N'oge oyi,"Harmattan wind from Sahara, Dec-Feb. Dusty!",time;season
+vocab-137,früh,Isi ụtụtụ,ee-see oo-too-too,time,beginner,Sehr früh,Nnọọ n'isi ụtụtụ,"Very early. Isi = head/beginning. Dawn.",time;daily
+vocab-138,spät,Mgbe,m-gbeh,time,beginner,Es ist spät,Ọ bụ mgbe,"Late. Also means when/time.",time;daily
+vocab-139,pünktlich,N'oge,n-oh-geh,time,beginner,Sei pünktlich!,Bịa n'oge!,"On time. African vs European time cultural!",time;common

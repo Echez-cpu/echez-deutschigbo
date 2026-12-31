@@ -1,0 +1,78 @@
+<aside class="daily-goals-sidebar">
+  
+  <!-- Streak Counter -->
+  <div class="sidebar-card streak-card">
+    <div class="card-icon">🔥</div>
+    <div class="card-content">
+      <div class="streak-number">{{ userStats?.currentStreak || 0 }}</div>
+      <div class="streak-label">Day Streak</div>
+      <p class="streak-message">Don't lose your streak!</p>
+    </div>
+  </div>
+
+  <!-- Daily Goal -->
+  <div class="sidebar-card goal-card">
+    <div class="goal-header">
+      <h3>Daily Goal</h3>
+      <button class="edit-btn" (click)="showGoalSelector = !showGoalSelector" type="button">
+        ⚙️
+      </button>
+    </div>
+
+    <!-- Goal Selector -->
+    @if (showGoalSelector) {
+      <div class="goal-options">
+        @for (option of goalOptions; track option) {
+          <button 
+            type="button"
+            [class.active]="dailyGoalData.targetXP === option"
+            (click)="selectGoal(option)">
+            {{ option }} XP
+          </button>
+        }
+      </div>
+    }
+
+    <!-- Progress Circle -->
+    <div class="progress-circle">
+      <svg viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="54" class="progress-bg" />
+        <circle 
+          cx="60" cy="60" r="54" 
+          class="progress-fill"
+          [style.stroke-dashoffset]="getProgressDashOffset()" />
+      </svg>
+      <div class="progress-text">
+        <div class="xp-earned">{{ dailyGoalData.currentXP }}</div>
+        <div class="xp-target">/ {{ dailyGoalData.targetXP }}</div>
+      </div>
+    </div>
+
+    <p class="goal-message">{{ getMotivationalMessage() }}</p>
+  </div>
+
+  <!-- Leaderboards -->
+  <div class="sidebar-card leaderboard-card" [class.locked]="!isLeaderboardUnlocked()">
+    <div class="card-icon">🏆</div>
+    <div class="card-content">
+      @if (isLeaderboardUnlocked()) {
+        <h3>Leaderboards</h3>
+        <p>Coming soon! Compete with others!</p>
+      } @else {
+        <h3>Unlock Leaderboards!</h3>
+        <p>Complete {{ getLessonsUntilLeaderboard() }} more lesson{{ getLessonsUntilLeaderboard() !== 1 ? 's' : '' }} to start competing</p>
+      }
+    </div>
+  </div>
+
+  <!-- Practice Hub -->
+  <div class="sidebar-card practice-card">
+    <div class="card-icon">💪</div>
+    <div class="card-content">
+      <h3>Practice Hub</h3>
+      <button class="practice-btn" type="button">Practice Mistakes</button>
+      <button class="practice-btn secondary" type="button">Time Challenge</button>
+    </div>
+  </div>
+
+</aside>

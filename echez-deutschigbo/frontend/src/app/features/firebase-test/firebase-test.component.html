@@ -1,0 +1,92 @@
+<div class="firebase-test">
+  <div class="container-sm">
+    <!-- Header -->
+    <div class="test-header">
+      <h1>🔥 Firebase Connection Test</h1>
+      <p class="test-subtitle">Diagnostic tool to verify Firebase services</p>
+    </div>
+
+    <!-- Overall Status Card -->
+    <div class="overall-status" [ngClass]="'overall-' + overallStatus()">
+      <div class="status-icon">{{ getStatusIcon(overallStatus() === 'pending' ? 'pending' : overallStatus() === 'success' ? 'success' : 'error') }}</div>
+      <div class="status-message">
+        <h2>{{ getOverallMessage() }}</h2>
+        <p *ngIf="overallStatus() === 'pending'">Run diagnostics to check all Firebase services</p>
+      </div>
+    </div>
+
+    <!-- Run Tests Button -->
+    <div class="test-actions">
+      <button 
+        class="btn btn-primary btn-lg"
+        (click)="runAllTests()"
+        [disabled]="isRunning()">
+        <span *ngIf="!isRunning()">Run All Tests</span>
+        <span *ngIf="isRunning()" class="spinner"></span>
+        <span *ngIf="isRunning()" style="margin-left: 0.5rem">Running tests...</span>
+      </button>
+    </div>
+
+    <!-- Test Results Grid -->
+    <div class="test-results">
+      <div class="results-header">
+        <h3>Test Results</h3>
+      </div>
+
+      <div class="results-grid">
+        <div 
+          class="result-card" 
+          *ngFor="let result of results()"
+          [ngClass]="getStatusClass(result.status)">
+          
+          <div class="result-header">
+            <div class="result-icon">{{ getStatusIcon(result.status) }}</div>
+            <div class="result-title">
+              <h4>{{ result.name }}</h4>
+              <span class="result-status">{{ result.status }}</span>
+            </div>
+          </div>
+
+          <div class="result-body">
+            <p class="result-message">{{ result.message }}</p>
+            <p class="result-details" *ngIf="result.details">
+              <strong>Details:</strong> {{ result.details }}
+            </p>
+            <p class="result-timestamp" *ngIf="result.timestamp">
+              <small>{{ result.timestamp | date:'short' }}</small>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Help Section -->
+    <div class="test-help">
+      <h3>👥 Need Help?</h3>
+      <div class="help-grid">
+        <div class="help-card">
+          <h4>❌ If tests fail:</h4>
+          <ul>
+            <li>Check Firebase Console for service status</li>
+            <li>Verify Firestore/Storage rules allow access</li>
+            <li>Ensure authentication methods are enabled</li>
+            <li>Check browser console for detailed errors</li>
+          </ul>
+        </div>
+        <div class="help-card">
+          <h4>🔗 Quick Links:</h4>
+          <ul>
+            <li><a href="https://console.firebase.google.com/project/echez-deutschigbo/authentication/users" target="_blank">Firebase Auth</a></li>
+            <li><a href="https://console.firebase.google.com/project/echez-deutschigbo/firestore" target="_blank">Firestore Database</a></li>
+            <li><a href="https://console.firebase.google.com/project/echez-deutschigbo/storage" target="_blank">Cloud Storage</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to Home -->
+    <div class="test-actions">
+      <a routerLink="/" class="btn btn-outline">← Back to Home</a>
+    </div>
+  </div>
+</div>

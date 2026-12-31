@@ -1,0 +1,122 @@
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">
+          Lerne Igbo.<br>
+          <span class="text-primary">Sprich mit Herz.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Die erste App für Deutsch-sprechende Igbo-Lerner. 
+          Entdecke die Schönheit der Igbo-Sprache und Kultur.
+        </p>
+        <div class="hero-buttons">
+          <a routerLink="/auth/register" class="btn btn-primary btn-lg">
+            Kostenlos starten →
+          </a>
+          <a routerLink="/auth/login" class="btn btn-outline btn-lg">
+            Anmelden
+          </a>
+        </div>
+        <p class="hero-note">✓ Keine Kreditkarte erforderlich • ✓ Jederzeit kündbar</p>
+      </div>
+      <div class="hero-image">
+        <div class="hero-card">
+          <div class="flag-icons">
+            <span class="flag">🇩🇪</span>
+            <span class="arrow">↔️</span>
+            <span class="flag">🇳🇬</span>
+          </div>
+          <p class="hero-card-text">Deutsch ↔ Igbo</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="section features">
+  <div class="container">
+    <div class="section-header">
+      <h2>Warum DeutschIgbo?</h2>
+      <p>Alles, was du brauchst, um Igbo effektiv zu lernen</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card" *ngFor="let feature of features">
+        <div class="feature-icon">{{ feature.icon }}</div>
+        <h3>{{ feature.title }}</h3>
+        <p>{{ feature.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How It Works Section -->
+<section class="section how-it-works">
+  <div class="container">
+    <div class="section-header">
+      <h2>So einfach geht's</h2>
+      <p>In 4 Schritten zur Igbo-Sprachkompetenz</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card" *ngFor="let step of steps">
+        <div class="step-number">{{ step.number }}</div>
+        <h3>{{ step.title }}</h3>
+        <p>{{ step.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section cta">
+  <div class="container">
+    <div class="cta-content">
+      <h2>Bereit, Igbo zu lernen?</h2>
+      <p>Starte heute kostenlos und entdecke eine neue Welt der Kommunikation.</p>
+      <a routerLink="/auth/register" class="btn btn-primary btn-lg">
+        Jetzt kostenlos starten →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4 class="footer-logo">
+          <span class="logo-de">Deutsch</span>
+          <span class="logo-connector">↔</span>
+          <span class="logo-ig">Igbo</span>
+        </h4>
+        <p>Die erste Lernplattform für Deutsch-sprechende Igbo-Lerner.</p>
+      </div>
+      <div class="footer-section">
+        <h5>App</h5>
+        <ul>
+          <li><a routerLink="/lessons">Lektionen</a></li>
+          <li><a routerLink="/dashboard">Dashboard</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h5>Rechtliches</h5>
+        <ul>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">AGB</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h5>Kontakt</h5>
+        <p>Fragen oder Feedback?<br>
+        <a href="mailto:hello@deutschigbo.de">hello&#64;deutschigbo.de</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 DeutschIgbo. Alle Rechte vorbehalten.</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,11 @@
+{
+  "name": "deutschigbo-audio-tools",
+  "version": "1.0.0",
+  "description": "Audio upload tools for Deutsch-Igbo learning app",
+  "scripts": {
+    "upload-audio": "node audio-tools/upload-audio.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}

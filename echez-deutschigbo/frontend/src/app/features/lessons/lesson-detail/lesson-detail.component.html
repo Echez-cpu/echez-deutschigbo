@@ -1,0 +1,106 @@
+<div class="lesson-detail-container">
+  @if (isLoading) {
+    <div class="loading">
+      <div class="spinner"></div>
+      <p>Loading lesson...</p>
+    </div>
+  } @else if (lesson) {
+    <!-- Header -->
+    <div class="lesson-header">
+      <button class="back-button" routerLink="/lessons">
+        ← Back to Lessons
+      </button>
+      
+      <div class="lesson-title-section">
+        <div class="lesson-icon">{{ lesson.icon }}</div>
+        <div class="lesson-info">
+          <h1>{{ lesson.title }}</h1>
+          <p class="lesson-description">{{ lesson.description }}</p>
+          <div class="lesson-meta">
+            <span class="badge" [ngClass]="getDifficultyClass()">
+              {{ lesson.difficulty }}
+            </span>
+            <span class="meta-item">📚 {{ vocabulary.length }} words</span>
+            <span class="meta-item">⏱️ {{ lesson.estimatedTime }} min</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Progress Section -->
+      @if (progress && progress.completionCount > 0) {
+        <div class="progress-section">
+          <div class="progress-header">
+            <span class="progress-label">Your Progress</span>
+            <span class="progress-text">{{ getLevelText() }}</span>
+          </div>
+          <div class="level-indicators">
+            <div class="level-circle" [class.active]="progress.completionCount >= 1">
+              {{ getLevelIcon(progress.level) }}
+            </div>
+            <div class="level-circle" [class.active]="progress.completionCount >= 2">
+              {{ progress.completionCount >= 2 ? getLevelIcon(progress.level) : '⚪' }}
+            </div>
+            <div class="level-circle" [class.active]="progress.completionCount >= 3">
+              {{ progress.completionCount >= 3 ? '🟡' : '⚪' }}
+            </div>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" [style.width.%]="getProgressPercentage()"></div>
+          </div>
+        </div>
+      } @else {
+        <div class="progress-section not-started">
+          <p>🎯 Ready to start this lesson!</p>
+        </div>
+      }
+    </div>
+
+    <!-- Vocabulary Preview -->
+    <div class="vocabulary-section">
+      <h2>📚 Vocabulary in This Lesson</h2>
+      <p class="section-description">Preview the words you'll learn. Click 🔊 to hear pronunciation.</p>
+      
+      <div class="vocabulary-grid">
+        @for (vocab of vocabulary; track vocab.id) {
+          <div class="vocab-card">
+            <div class="vocab-header">
+              <span class="vocab-german">{{ vocab.german }}</span>
+              <button class="audio-btn" (click)="playAudio(vocab, 'de')" title="Play German">
+                🔊 DE
+              </button>
+            </div>
+            <div class="vocab-divider"></div>
+            <div class="vocab-footer">
+              <span class="vocab-igbo">{{ vocab.igbo }}</span>
+              <button class="audio-btn" (click)="playAudio(vocab, 'ig')" title="Play Igbo">
+                🔊 IG
+              </button>
+            </div>
+            @if (vocab.pronunciation) {
+              <div class="vocab-pronunciation">{{ vocab.pronunciation }}</div>
+            }
+          </div>
+        }
+      </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="action-section">
+      @if (isUnlocked) {
+        <button class="start-button" (click)="startPractice()">
+          <span class="button-icon">🚀</span>
+          <span class="button-text">Start Practice</span>
+        </button>
+        <p class="practice-note">Practice with flashcards and earn XP!</p>
+      } @else {
+        <div class="locked-message">
+          <span class="lock-icon">🔒</span>
+          <p>Complete previous lessons to unlock this one</p>
+          <button class="back-button-alt" routerLink="/lessons">
+            Back to Lessons
+          </button>
+        </div>
+      }
+    </div>
+  }
+</div>

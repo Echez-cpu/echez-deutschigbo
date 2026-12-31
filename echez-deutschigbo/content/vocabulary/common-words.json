@@ -1,0 +1,571 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2026-09-18",
+    "totalWords": 50,
+    "language": "de-ig",
+    "description": "Die häufigsten Igbo-Wörter für deutsche Lernende"
+  },
+  "categories": {
+    "greetings": {
+      "name": "Begrüßungen",
+      "nameIgbo": "Ekele",
+      "words": [
+        {
+          "id": "w001",
+          "german": "Hallo",
+          "igbo": "Ndewo",
+          "pronunciation": "n-deh-woh",
+          "partOfSpeech": "interjection",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/ndewo.mp3"
+        },
+        {
+          "id": "w002",
+          "german": "Guten Morgen",
+          "igbo": "Ụtụtụ ọma",
+          "pronunciation": "oo-too-too oh-mah",
+          "partOfSpeech": "phrase",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/ututu-oma.mp3"
+        },
+        {
+          "id": "w003",
+          "german": "Guten Tag",
+          "igbo": "Ehihie ọma",
+          "pronunciation": "eh-hee-hee-eh oh-mah",
+          "partOfSpeech": "phrase",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/ehihie-oma.mp3"
+        },
+        {
+          "id": "w004",
+          "german": "Guten Abend",
+          "igbo": "Mgbede ọma",
+          "pronunciation": "m-gbeh-deh oh-mah",
+          "partOfSpeech": "phrase",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/mgbede-oma.mp3"
+        },
+        {
+          "id": "w005",
+          "german": "Auf Wiedersehen",
+          "igbo": "Ka ọ dị",
+          "pronunciation": "kah oh dee",
+          "partOfSpeech": "phrase",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/ka-o-di.mp3"
+        }
+      ]
+    },
+    "courtesy": {
+      "name": "Höflichkeit",
+      "nameIgbo": "Nkwanye ùgwù",
+      "words": [
+        {
+          "id": "w006",
+          "german": "Danke",
+          "igbo": "Daalụ",
+          "pronunciation": "dah-ah-loo",
+          "partOfSpeech": "interjection",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/daalu.mp3"
+        },
+        {
+          "id": "w007",
+          "german": "Bitte",
+          "igbo": "Biko",
+          "pronunciation": "bee-koh",
+          "partOfSpeech": "adverb",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/biko.mp3"
+        },
+        {
+          "id": "w008",
+          "german": "Entschuldigung",
+          "igbo": "Ndo",
+          "pronunciation": "n-doh",
+          "partOfSpeech": "interjection",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/ndo.mp3"
+        }
+      ]
+    },
+    "numbers": {
+      "name": "Zahlen",
+      "nameIgbo": "Ọnụọgụgụ",
+      "words": [
+        {
+          "id": "w009",
+          "german": "eins",
+          "igbo": "otu",
+          "pronunciation": "oh-too",
+          "partOfSpeech": "number",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/otu.mp3"
+        },
+        {
+          "id": "w010",
+          "german": "zwei",
+          "igbo": "abụọ",
+          "pronunciation": "ah-boo-oh",
+          "partOfSpeech": "number",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/abuo.mp3"
+        },
+        {
+          "id": "w011",
+          "german": "drei",
+          "igbo": "atọ",
+          "pronunciation": "ah-toh",
+          "partOfSpeech": "number",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/ato.mp3"
+        },
+        {
+          "id": "w012",
+          "german": "vier",
+          "igbo": "anọ",
+          "pronunciation": "ah-noh",
+          "partOfSpeech": "number",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/ano.mp3"
+        },
+        {
+          "id": "w013",
+          "german": "fünf",
+          "igbo": "ise",
+          "pronunciation": "ee-seh",
+          "partOfSpeech": "number",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/ise.mp3"
+        }
+      ]
+    },
+    "family": {
+      "name": "Familie",
+      "nameIgbo": "Ezinụlọ",
+      "words": [
+        {
+          "id": "w014",
+          "german": "Vater",
+          "igbo": "Nna",
+          "pronunciation": "n-nah",
+          "partOfSpeech": "noun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/nna.mp3"
+        },
+        {
+          "id": "w015",
+          "german": "Mutter",
+          "igbo": "Nne",
+          "pronunciation": "n-neh",
+          "partOfSpeech": "noun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/nne.mp3"
+        },
+        {
+          "id": "w016",
+          "german": "Bruder/Schwester",
+          "igbo": "Nwanne",
+          "pronunciation": "nwah-neh",
+          "partOfSpeech": "noun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/nwanne.mp3"
+        },
+        {
+          "id": "w017",
+          "german": "Kind",
+          "igbo": "Nwa",
+          "pronunciation": "nwah",
+          "partOfSpeech": "noun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/nwa.mp3"
+        }
+      ]
+    },
+    "pronouns": {
+      "name": "Pronomen",
+      "nameIgbo": "Nnọchiaha",
+      "words": [
+        {
+          "id": "w018",
+          "german": "ich",
+          "igbo": "m/mụ",
+          "pronunciation": "m/moo",
+          "partOfSpeech": "pronoun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/m-mu.mp3"
+        },
+        {
+          "id": "w019",
+          "german": "du",
+          "igbo": "gị",
+          "pronunciation": "gee",
+          "partOfSpeech": "pronoun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/gi.mp3"
+        },
+        {
+          "id": "w020",
+          "german": "er/sie",
+          "igbo": "ya",
+          "pronunciation": "yah",
+          "partOfSpeech": "pronoun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/ya.mp3"
+        },
+        {
+          "id": "w021",
+          "german": "wir",
+          "igbo": "anyị",
+          "pronunciation": "ah-nyee",
+          "partOfSpeech": "pronoun",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/anyi.mp3"
+        }
+      ]
+    },
+    "commonVerbs": {
+      "name": "Häufige Verben",
+      "nameIgbo": "Ngwaa a na-ejikarị",
+      "words": [
+        {
+          "id": "w022",
+          "german": "sein",
+          "igbo": "bụ",
+          "pronunciation": "boo",
+          "partOfSpeech": "verb",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/bu.mp3"
+        },
+        {
+          "id": "w023",
+          "german": "gehen",
+          "igbo": "ga",
+          "pronunciation": "gah",
+          "partOfSpeech": "verb",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/ga.mp3"
+        },
+        {
+          "id": "w024",
+          "german": "kommen",
+          "igbo": "bịa",
+          "pronunciation": "bee-ah",
+          "partOfSpeech": "verb",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/bia.mp3"
+        },
+        {
+          "id": "w025",
+          "german": "essen",
+          "igbo": "rie/ri",
+          "pronunciation": "ree-eh/ree",
+          "partOfSpeech": "verb",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/rie.mp3"
+        },
+        {
+          "id": "w026",
+          "german": "trinken",
+          "igbo": "ṅụọ",
+          "pronunciation": "noo-oh",
+          "partOfSpeech": "verb",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/nuo.mp3"
+        },
+        {
+          "id": "w027",
+          "german": "sehen",
+          "igbo": "hụ",
+          "pronunciation": "hoo",
+          "partOfSpeech": "verb",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/hu.mp3"
+        },
+        {
+          "id": "w028",
+          "german": "wissen",
+          "igbo": "mara",
+          "pronunciation": "mah-rah",
+          "partOfSpeech": "verb",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/mara.mp3"
+        }
+      ]
+    },
+    "questions": {
+      "name": "Fragewörter",
+      "nameIgbo": "Okwu ajụjụ",
+      "words": [
+        {
+          "id": "w029",
+          "german": "was",
+          "igbo": "gịnị",
+          "pronunciation": "gee-nee",
+          "partOfSpeech": "pronoun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/gini.mp3"
+        },
+        {
+          "id": "w030",
+          "german": "wer",
+          "igbo": "onye",
+          "pronunciation": "oh-nyeh",
+          "partOfSpeech": "pronoun",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/onye.mp3"
+        },
+        {
+          "id": "w031",
+          "german": "wo",
+          "igbo": "ebee",
+          "pronunciation": "eh-beh-eh",
+          "partOfSpeech": "adverb",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/ebee.mp3"
+        },
+        {
+          "id": "w032",
+          "german": "wann",
+          "igbo": "mgbe",
+          "pronunciation": "m-gbeh",
+          "partOfSpeech": "adverb",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/mgbe.mp3"
+        },
+        {
+          "id": "w033",
+          "german": "wie",
+          "igbo": "kedu",
+          "pronunciation": "keh-doo",
+          "partOfSpeech": "adverb",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/kedu.mp3"
+        },
+        {
+          "id": "w034",
+          "german": "warum",
+          "igbo": "gịnị mere",
+          "pronunciation": "gee-nee meh-reh",
+          "partOfSpeech": "phrase",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/gini-mere.mp3"
+        }
+      ]
+    },
+    "time": {
+      "name": "Zeit",
+      "nameIgbo": "Oge",
+      "words": [
+        {
+          "id": "w035",
+          "german": "heute",
+          "igbo": "taa",
+          "pronunciation": "tah-ah",
+          "partOfSpeech": "adverb",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/taa.mp3"
+        },
+        {
+          "id": "w036",
+          "german": "morgen",
+          "igbo": "echi",
+          "pronunciation": "eh-chee",
+          "partOfSpeech": "adverb",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/echi.mp3"
+        },
+        {
+          "id": "w037",
+          "german": "gestern",
+          "igbo": "ụnyaahụ",
+          "pronunciation": "oo-nyah-ah-hoo",
+          "partOfSpeech": "adverb",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/unyaahu.mp3"
+        },
+        {
+          "id": "w038",
+          "german": "jetzt",
+          "igbo": "ugbu a",
+          "pronunciation": "oo-gboo ah",
+          "partOfSpeech": "adverb",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/ugbu-a.mp3"
+        }
+      ]
+    },
+    "basicAdjectives": {
+      "name": "Grundlegende Adjektive",
+      "nameIgbo": "Nkọwa okwu",
+      "words": [
+        {
+          "id": "w039",
+          "german": "gut",
+          "igbo": "ọma",
+          "pronunciation": "oh-mah",
+          "partOfSpeech": "adjective",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/oma.mp3"
+        },
+        {
+          "id": "w040",
+          "german": "schlecht",
+          "igbo": "ọjọọ",
+          "pronunciation": "oh-joh-oh",
+          "partOfSpeech": "adjective",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/ojoo.mp3"
+        },
+        {
+          "id": "w041",
+          "german": "groß",
+          "igbo": "ukwu",
+          "pronunciation": "oo-kwoo",
+          "partOfSpeech": "adjective",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/ukwu.mp3"
+        },
+        {
+          "id": "w042",
+          "german": "klein",
+          "igbo": "obere",
+          "pronunciation": "oh-beh-reh",
+          "partOfSpeech": "adjective",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/obere.mp3"
+        },
+        {
+          "id": "w043",
+          "german": "neu",
+          "igbo": "ọhụrụ",
+          "pronunciation": "oh-hoo-roo",
+          "partOfSpeech": "adjective",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/ohuru.mp3"
+        },
+        {
+          "id": "w044",
+          "german": "alt",
+          "igbo": "ochie",
+          "pronunciation": "oh-chee-eh",
+          "partOfSpeech": "adjective",
+          "difficulty": "beginner",
+          "frequency": "high",
+          "audioUrl": "/audio/ochie.mp3"
+        }
+      ]
+    },
+    "commonNouns": {
+      "name": "Häufige Substantive",
+      "nameIgbo": "Aha ihe",
+      "words": [
+        {
+          "id": "w045",
+          "german": "Haus",
+          "igbo": "ụlọ",
+          "pronunciation": "oo-loh",
+          "partOfSpeech": "noun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/ulo.mp3"
+        },
+        {
+          "id": "w046",
+          "german": "Wasser",
+          "igbo": "mmiri",
+          "pronunciation": "m-mee-ree",
+          "partOfSpeech": "noun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/mmiri.mp3"
+        },
+        {
+          "id": "w047",
+          "german": "Essen",
+          "igbo": "nri",
+          "pronunciation": "n-ree",
+          "partOfSpeech": "noun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/nri.mp3"
+        },
+        {
+          "id": "w048",
+          "german": "Name",
+          "igbo": "aha",
+          "pronunciation": "ah-hah",
+          "partOfSpeech": "noun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/aha.mp3"
+        },
+        {
+          "id": "w049",
+          "german": "Tag",
+          "igbo": "ụbọchị",
+          "pronunciation": "oo-boh-chee",
+          "partOfSpeech": "noun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/ubochi.mp3"
+        },
+        {
+          "id": "w050",
+          "german": "Mensch/Person",
+          "igbo": "mmadụ",
+          "pronunciation": "m-mah-doo",
+          "partOfSpeech": "noun",
+          "difficulty": "beginner",
+          "frequency": "very-high",
+          "audioUrl": "/audio/mmadu.mp3"
+        }
+      ]
+    }
+  }
+}
