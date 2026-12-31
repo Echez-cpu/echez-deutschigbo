@@ -67,6 +67,8 @@ node_modules/
 
 frontend/src/environments/environment.prod.ts
 frontend/src/environments/environment.ts
+**/environments/environment*.ts
+
 # dataconnect generated files
 .dataconnect
 
