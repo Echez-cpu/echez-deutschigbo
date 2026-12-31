@@ -65,5 +65,25 @@ node_modules/
 # dotenv environment variables file
 .env
 
+frontend/src/environments/environment.prod.ts
+frontend/src/environments/environment.ts
 # dataconnect generated files
 .dataconnect
+
+ARCHITECTURAL_FIXES_SUMMARY.md
+ARCHITECTURE_DIAGRAM.md
+AUDIO_CHECKLIST.md
+AUDIO_QUICK_START.md
+AUDIO_RECORDING_GUIDE.md
+AUDIO_SETUP_COMPLETE.md             
+AUDIO_SYSTEM_COMPLETE.md
+README_PHASE3.md
+IMPLEMENTATION_REPORT.md
+IMPLEMENTATION_COMPLETE.md
+FLASHCARD_FIX_VERIFICATION.md
+FLASHCARD_FIX_SUMMARY.md
+FIREBASE_TEST_COMPONENT.md
+FIREBASE_TEST_GUIDE.md
+VERIFICATION.md
+TESTING_CHECKLIST.md
+VOCABULARY_QUICK_START.md
